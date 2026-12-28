@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leo Castro | Serviços de TI</title>
+<meta name="claude:search" content="Site de portfólio e serviços de TI em azul-marinho, com apresentação, habilidades, projetos, formulário de contato e link para WhatsApp.">
+<meta name="description" content="Instalação de sistemas, manutenção, suporte e orientação em informática.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="#inicio">Leo Castro</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="#inicio">Início</a><a href="#sobre">Sobre mim</a><a href="#servicos">Serviços</a>
+    <a href="#habilidades">Habilidades</a><a href="#portfolio">Portfólio</a><a href="#contato">Contato</a>
+  </nav>
+</header>
+<main id="conteudo">
+  <section id="inicio" class="hero">
+    <div>
+      <h1>Computador lento, sem internet ou sem ligar? Vamos descobrir o motivo.</h1>
+      <p>Formatação, manutenção, redes e orientação em informática, explicadas sem “tecniquês”.</p>
+      <p class="acoes"><a class="btn" href="#servicos">Ver serviços</a><a class="btn contorno" href="#contato">Entrar em contato</a></p>
+    </div>
+    <div class="painel">
+      <h2>O que está acontecendo?</h2>
+      <div class="chips" id="sintomas"></div>
+      <div id="resposta" aria-live="polite"></div>
+      <button class="btn" id="pedir-diagnostico" type="button">Pedir ajuda com isso</button>
+    </div>
+  </section>
+
+  <section id="sobre" class="revelar">
+    <h2>Sobre mim</h2>
+    <p>Sou apaixonado por tecnologia e estou construindo minha carreira em Tecnologia da Informação. Meu foco é entender o problema, encontrar a causa e resolver.</p>
+    <div class="grade">
+      <article><h3>Trajetória</h3><p>Aprendizado prático com computadores, sistemas e redes, aplicado em projetos e atendimentos.</p></article>
+      <article><h3>Formação técnica em andamento</h3><p>Curso técnico na área de TI. <!-- EDITE: nome do curso, instituição e previsão de conclusão --></p></article>
+      <article><h3>Resolução de problemas</h3><p>Diagnóstico passo a passo, teste da solução e orientação para evitar que o problema volte.</p></article>
+    </div>
+  </section>
+
+  <section id="servicos" class="faixa revelar">
+    <h2>Serviços</h2>
+    <div class="grade"><article><h3>Formatação e instalação</h3><p>Para sistema travando, corrompido ou computador novo.</p><ul><li>Cópia dos seus arquivos</li><li>Windows ou Linux com drivers</li><li>Programas essenciais</li></ul><button type="button" class="btn contorno" data-pedido="Formatação e instalação">Pedir este serviço</button></article><article><h3>Manutenção básica</h3><p>Para computador lento, quente ou cheio.</p><ul><li>Limpeza de arquivos e inicialização</li><li>Atualizações</li><li>Avaliação de SSD e memória</li></ul><button type="button" class="btn contorno" data-pedido="Manutenção básica">Pedir este serviço</button></article><article><h3>Suporte e redes</h3><p>Para Wi-Fi caindo, impressora ou erro em programa.</p><ul><li>Ajuste de roteador</li><li>Impressoras e compartilhamento</li><li>Diagnóstico de erros</li></ul><button type="button" class="btn contorno" data-pedido="Suporte e redes">Pedir este serviço</button></article><article><h3>Orientação em informática</h3><p>Para quem quer usar o computador com segurança.</p><ul><li>Arquivos e e-mail</li><li>Senhas e golpes comuns</li><li>Dúvidas do dia a dia</li></ul><button type="button" class="btn contorno" data-pedido="Orientação em informática">Pedir este serviço</button></article></div>
+    <h2 class="sub">Como funciona o atendimento</h2>
+    <ol class="passos"><li><b>Você conta o problema</b>Por WhatsApp ou formulário.</li><li><b>Eu faço o diagnóstico</b>Verifico a causa provável.</li><li><b>Você aprova</b>Nada é alterado sem combinar antes.</li><li><b>Entrega explicada</b>Mostro o que foi feito e como evitar repetir.</li></ol>
+  </section>
+
+  <section id="habilidades" class="revelar">
+    <h2>Habilidades</h2>
+    <div class="grade">
+      <article><h3>Informática</h3><ul class="tags"><li>Windows</li><li>Linux</li><li>Pacote Office</li><li>Hardware básico</li></ul></article>
+      <article><h3>Redes</h3><ul class="tags"><li>TCP/IP</li><li>Wi-Fi e roteadores</li><li>Cabeamento</li><li>Compartilhamento</li></ul></article>
+      <article><h3>Programação básica</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Lógica</li></ul></article>
+    </div>
+  </section>
+
+  <section id="portfolio" class="revelar">
+    <h2>Portfólio</h2>
+    <p>Projetos de exemplo: substitua pelos seus trabalhos reais antes de divulgar.</p>
+    <div class="chips filtros" role="group" aria-label="Filtrar projetos"><button type="button" data-filtro="todos" aria-pressed="true">Todos</button><button type="button" data-filtro="redes" aria-pressed="false">Redes</button><button type="button" data-filtro="sistemas" aria-pressed="false">Sistemas</button><button type="button" data-filtro="web" aria-pressed="false">Web</button></div>
+    <div class="grade"><article data-cat="redes"><img src="img/rede.svg" alt="Ilustração de uma rede" width="320" height="180" loading="lazy"><h3>Wi-Fi em casa com cômodos sem sinal</h3><ul class="tags"><li>Wi-Fi</li><li>TCP/IP</li></ul><details><summary>Ver detalhes</summary><p><b>Problema:</b> Sinal fraco longe do roteador.</p><p><b>Solução:</b> Reposicionar o roteador, trocar o canal e revisar a senha.</p><p><b>Como testar:</b> Medir a velocidade em cada cômodo antes e depois.</p></details></article><article data-cat="sistemas"><img src="img/sistema.svg" alt="Ilustração de um monitor" width="320" height="180" loading="lazy"><h3>Recuperação de um PC lento</h3><ul class="tags"><li>Windows</li><li>Backup</li></ul><details><summary>Ver detalhes</summary><p><b>Problema:</b> Inicialização demorada e travamentos.</p><p><b>Solução:</b> Backup, instalação limpa e drivers atualizados.</p><p><b>Como testar:</b> Cronometrar a inicialização antes e depois.</p></details></article><article data-cat="web"><img src="img/site.svg" alt="Ilustração de código" width="320" height="180" loading="lazy"><h3>Este site</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><details><summary>Ver detalhes</summary><p><b>Problema:</b> Divulgar serviços em celular e computador.</p><p><b>Solução:</b> Página responsiva com diagnóstico interativo.</p><p><b>Como testar:</b> Abrir em telas diferentes e navegar pelo teclado.</p></details></article></div>
+  </section>
+
+  <section id="contato" class="faixa revelar">
+    <h2>Contato</h2>
+    <p>Conte o que está acontecendo. A mensagem abre pronta no WhatsApp ou no seu e-mail para você enviar.</p>
+    <div class="contato">
+      <form id="form" novalidate>
+        <label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required minlength="3" aria-describedby="erro-nome"><small id="erro-nome"></small>
+        <label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="erro-email"><small id="erro-email"></small>
+        <label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" required minlength="10" aria-describedby="erro-mensagem"></textarea><small id="erro-mensagem"></small>
+        <p class="acoes"><button class="btn" value="whatsapp">Enviar pelo WhatsApp</button><button class="btn contorno" value="email">Enviar por e-mail</button></p>
+        <p id="status" role="status"></p>
+      </form>
+      <div>
+        <h3>Fale direto</h3>
+        <p><a class="btn" data-whatsapp href="#contato" target="_blank" rel="noopener">Conversar no WhatsApp</a></p>
+        <h3>Redes profissionais</h3>
+        <p><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<a class="zap" data-whatsapp href="#contato" target="_blank" rel="noopener">WhatsApp</a>
+<footer>© <span id="ano">2026</span> Leo Castro</footer>
+</body>
+</html>

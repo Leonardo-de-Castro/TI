@@ -1,0 +1,58 @@
+/* 1. Cores e fontes */
+:root{--marinho:#0b2545;--claro:#7cc6fe;--fundo:#fff;--faixa:#eef1f5;--texto:#1d2939;--suave:#526175;--titulo:#0b2545;--borda:#cfd6e0;--erro:#b42318;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fundo:#081a31;--faixa:#0e2544;--texto:#e6edf5;--suave:#a9b8cc;--titulo:#fff;--borda:#2a466b;--erro:#ffaca3;color-scheme:dark}}
+:root[data-theme="dark"]{--fundo:#081a31;--faixa:#0e2544;--texto:#e6edf5;--suave:#a9b8cc;--titulo:#fff;--borda:#2a466b;--erro:#ffaca3;color-scheme:dark}
+/* 2. Base */
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(5rem + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--fundo);color:var(--texto);font:1rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3,.marca{font-family:"Space Grotesk",system-ui,sans-serif;color:var(--titulo);line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,4rem);margin:0 0 1rem}h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-top:0}
+p{max-width:65ch;color:var(--suave)}a{color:inherit}img{max-width:100%;height:auto;border-radius:4px}
+:focus-visible{outline:3px solid #2b90d9;outline-offset:3px}
+.pular{position:absolute;left:-999px}.pular:focus{left:1rem;top:1rem;z-index:20;background:#fff;color:#000;padding:.5rem}
+/* 3. Cabeçalho */
+.topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 6vw;background:var(--fundo);border-bottom:1px solid var(--borda)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--fundo);z-index:10}
+.marca{font-size:1.3rem;font-weight:700;text-decoration:none}
+nav{display:flex;gap:1.5rem}nav a{text-decoration:none;border-bottom:2px solid transparent;transition:border-color .2s}nav a:hover,nav a.ativo{border-color:var(--claro)}
+.menu-btn{display:none;font:inherit;background:none;color:var(--texto);border:1px solid var(--borda);border-radius:4px;padding:.4rem .9rem}
+/* 4. Seções e grade */
+section{padding:4.5rem 6vw}.faixa{background:var(--faixa)}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:2rem}
+article{border-top:3px solid var(--claro);padding-top:.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.tags li{border:1px solid var(--borda);border-radius:99px;padding:.15rem .8rem;font-size:.9rem}
+/* 5. Destaque inicial (sempre marinho) */
+.hero{display:grid;grid-template-columns:3fr 2fr;gap:3rem;align-items:center;min-height:75vh;background:var(--marinho)}
+.hero h1{color:#fff}.hero p{color:#c9d6e8;font-size:1.15rem}
+.diagnostico{list-style:none;margin:0;padding:1rem 1.5rem;border:1px solid #31557f;border-radius:10px;color:#fff}
+.diagnostico li{padding:.7rem 0;animation:surgir .5s both}
+.diagnostico li::before{content:"✓";color:var(--claro);margin-right:.8rem;font-weight:700}
+.diagnostico li:nth-child(2){animation-delay:.35s}.diagnostico li:nth-child(3){animation-delay:.7s}.diagnostico li:nth-child(4){animation-delay:1.05s}.diagnostico li:nth-child(5){animation-delay:1.4s}
+@keyframes surgir{from{opacity:0;transform:translateX(-12px)}}
+/* 6. Botões e formulário */
+.acoes{display:flex;flex-wrap:wrap;gap:1rem}
+.btn{display:inline-block;font:500 1rem "IBM Plex Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;padding:.75rem 1.4rem;border-radius:6px;border:2px solid var(--claro);background:var(--claro);color:#0b2545;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.contorno{background:transparent;color:var(--titulo)}.hero .contorno{color:#fff}
+.contato{display:grid;grid-template-columns:2fr 1fr;gap:3rem}
+label{display:block;font-weight:500}input,textarea{width:100%;font:inherit;padding:.7rem;border:1px solid var(--borda);border-radius:6px;background:var(--fundo);color:var(--texto)}
+[aria-invalid="true"]{border-color:var(--erro)}small{display:block;min-height:1.5rem;color:var(--erro)}
+footer{padding:2rem 6vw;background:var(--marinho);color:#fff}
+/* 7. Animação de entrada (só com JavaScript ativo) */
+.js .revelar{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.js .revelar.visivel{opacity:1;transform:none}
+/* 8. Telas menores e menos movimento */
+@media (max-width:820px){.hero,.contato{grid-template-columns:1fr}.menu-btn{display:block}.js nav{display:none;width:100%;flex-direction:column;gap:.8rem}.js nav.aberto{display:flex}nav{flex-wrap:wrap}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* 9. Interações */
+.hero{grid-template-columns:1fr 1fr}.hero h1{font-size:clamp(2rem,4.5vw,3.3rem)}
+.painel{padding:1.5rem;border:1px solid #31557f;border-radius:14px;background:#102f57}
+.painel h2{color:#fff;font-size:1.4rem}.painel p,.painel b{color:#fff}#resposta{min-height:8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}.chips button{font:inherit;cursor:pointer;padding:.4rem .9rem;border-radius:99px;border:1px solid var(--borda);background:transparent;color:var(--texto);transition:background .2s}
+.painel .chips button{color:#fff;border-color:#5b7fa8}.chips button[aria-pressed="true"]{background:var(--claro);border-color:var(--claro);color:#0b2545}
+.filtros{margin-bottom:2rem}summary{cursor:pointer;font-weight:500}[hidden]{display:none}
+#servicos article{display:flex;flex-direction:column;background:var(--fundo);padding:1rem;border-radius:0 0 8px 8px}#servicos article ul{padding-left:1.2rem;flex:1}
+.sub{margin-top:4rem}.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1.5rem;padding-left:1.2rem}.passos b{display:block;color:var(--titulo)}
+.zap{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:9;padding:.8rem 1.2rem;border-radius:99px;background:var(--claro);color:#0b2545;font-weight:500;text-decoration:none;border:2px solid #0b2545}
+footer{padding-bottom:5rem}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
